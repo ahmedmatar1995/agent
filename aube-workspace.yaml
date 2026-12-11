@@ -1,0 +1,2 @@
+trustPolicyExclude:
+  - "chromium-bidi@157.0.8090-0"
