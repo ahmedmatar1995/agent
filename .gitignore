@@ -21,3 +21,4 @@ todos.json
 .playwright-mcp
 .vscode
 .github
+.env*
