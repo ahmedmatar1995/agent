@@ -2,12 +2,10 @@ import { tool } from 'ai'
 import { z } from 'zod'
 import type { Id } from '../../../convex/_generated/dataModel'
 import { api } from '../../../convex/_generated/api'
-import { ConvexHttpClient } from 'convex/browser'
+import { convex } from '../../lib/convex'
 
 import Exceljs from 'exceljs'
 import { Document, HeadingLevel, Packer, Paragraph, TextRun } from 'docx'
-
-const convex = new ConvexHttpClient(process.env.VITE_CONVEX_URL!)
 
 type Cell = string | number | boolean | null
 

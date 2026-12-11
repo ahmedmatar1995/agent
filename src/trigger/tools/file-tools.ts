@@ -1,13 +1,11 @@
 import { tool } from 'ai'
 import type { Sandbox } from '@daytonaio/sdk'
-import { ConvexHttpClient } from 'convex/browser'
+import { convex } from '../../lib/convex'
 import { api } from '../../../convex/_generated/api'
 import type { Doc, Id } from '../../../convex/_generated/dataModel'
 import { z } from 'zod'
 
 import { daytona } from '#/lib/daytona'
-
-const convex = new ConvexHttpClient(process.env.VITE_CONVEX_URL!)
 
 const ROOT = '/home/daytona/workspace'
 

@@ -1,11 +1,9 @@
 import { tool } from 'ai'
 import { z } from 'zod'
-import { ConvexHttpClient } from 'convex/browser'
+import { convex } from '../../lib/convex'
 import type { Id } from '../../../convex/_generated/dataModel'
 import { api } from '../../../convex/_generated/api'
 import PDFDocument from 'pdfkit'
-
-const convex = new ConvexHttpClient(process.env.VITE_CONVEX_URL!)
 
 type Section = {
   heading?: string

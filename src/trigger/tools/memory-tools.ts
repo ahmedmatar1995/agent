@@ -2,9 +2,7 @@ import { tool } from 'ai'
 import { z } from 'zod'
 import { api } from '../../../convex/_generated/api'
 import type { Id } from '../../../convex/_generated/dataModel'
-import { ConvexHttpClient } from 'convex/browser'
-
-const convex = new ConvexHttpClient(process.env.VITE_CONVEX_URL!)
+import { convex } from '../../lib/convex'
 
 export function createMemoryTools(botId: Id<'bot'>) {
   return {

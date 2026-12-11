@@ -3,15 +3,13 @@ import { stepCountIs } from 'ai'
 import { google } from '@ai-sdk/google'
 import { z } from 'zod'
 import { getSandbox, createFileTools } from './tools/file-tools'
-import { ConvexHttpClient } from 'convex/browser'
+import { convex } from '../lib/convex'
 import { api } from '../../convex/_generated/api'
 import type { Id } from '../../convex/_generated/dataModel'
 import { createPDFTool } from './tools/pdf-tool'
 import { createBrowserTools } from './tools/browser-tools'
 import { createMemoryTools } from './tools/memory-tools'
 import { createDocumentTools } from './tools/document-tools'
-
-const convex = new ConvexHttpClient(process.env.VITE_CONVEX_URL!)
 
 const MODEL = google('gemini-3.5-flash-lite')
 
